@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Galerie — IKA SOW Immobilier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- EN-TÊTE COMMUN -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">IKA SOW</a>
+            
+            <button class="mobile-menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="galerie.html" class="nav-link active">Galerie</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-navy btn-nav">Nous contacter</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- EN-TÊTE DE PAGE GALERIE (Page 3 du PDF) -->
+        <section class="page-header-section">
+            <div class="container">
+                <span class="category-label label-gold">GALERIE</span>
+                <h1 class="page-title">Nos biens en images</h1>
+                <p class="page-intro">
+                    Découvrez notre sélection de propriétés disponibles à la vente et à la location, choisies pour leur qualité et leur emplacement.
+                </p>
+
+                <!-- Boutons de filtrage fonctionnels -->
+                <div class="filter-bar" role="group" aria-label="Filtrer les biens immobiliers">
+                    <button type="button" class="filter-btn active" data-filter="all">Tous</button>
+                    <button type="button" class="filter-btn" data-filter="vente">Vente</button>
+                    <button type="button" class="filter-btn" data-filter="location">Location</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRILLE DES 6 BIENS IMMOBILIERS (Page 3 du PDF) -->
+        <section class="section gallery-section reveal-on-scroll">
+            <div class="container">
+                <div class="properties-grid" id="gallery-grid">
+                    
+                    <!-- 1. Vente - Villa -->
+                    <article class="property-card" data-category="vente">
+                        <div class="property-image-box">
+                            <img src="images/villa.jpg" alt="Villa en vente">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">VENTE &middot; VILLA</span>
+                            <h2 class="property-title">Villa des Jardins — ACI 2000</h2>
+                            <p class="property-desc">
+                                Villa contemporaine avec grand salon lumineux, terrasse couverte, jardin paysager et dépendance personnel.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">4 ch. &middot; 320 m²</span>
+                                <span class="property-price">145 000 000 FCFA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Location - Appartement -->
+                    <article class="property-card" data-category="location">
+                        <div class="property-image-box">
+                            <img src="images/appartement.jpg" alt="Appartement en location">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">LOCATION &middot; APPARTEMENT</span>
+                            <h2 class="property-title">Résidence Le Fleuve — Hippodrome</h2>
+                            <p class="property-desc">
+                                Appartement climatisé bien agencé, séjour spacieux, cuisine équipée, balcon et gardiennage 24h/24.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">2 ch. &middot; 95 m²</span>
+                                <span class="property-price">450 000 FCFA / mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Vente - Maison -->
+                    <article class="property-card" data-category="vente">
+                        <div class="property-image-box">
+                            <img src="images/maison.jpg" alt="Maison en vente">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">VENTE &middot; MAISON</span>
+                            <h2 class="property-title">Maison Familiale — Badalabougou</h2>
+                            <p class="property-desc">
+                                Maison conviviale sur parcelle clôturée, double séjour, cour ombragée et accès facile aux axes principaux.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">3 ch. &middot; 210 m²</span>
+                                <span class="property-price">85 000 000 FCFA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Vente - Terrain -->
+                    <article class="property-card" data-category="vente">
+                        <div class="property-image-box">
+                            <img src="images/terrain.jpg" alt="Terrain constructible en vente">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">VENTE &middot; TERRAIN</span>
+                            <h2 class="property-title">Terrain Viabilisé — Kalaban-Coro</h2>
+                            <p class="property-desc">
+                                Parcelle bien située avec titre foncier / attestation de propriété vérifiée, idéale pour résidence ou projet locatif.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">0 ch. &middot; 600 m²</span>
+                                <span class="property-price">32 000 000 FCFA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Location - Duplex -->
+                    <article class="property-card" data-category="location">
+                        <div class="property-image-box">
+                            <img src="images/duplex.jpg" alt="Duplex en location">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">LOCATION &middot; DUPLEX</span>
+                            <h2 class="property-title">Duplex Élégance — Hamdallaye</h2>
+                            <p class="property-desc">
+                                Duplex moderne sur deux niveaux avec séjour double hauteur, suite parentale, dressing et terrasse privative.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">3 ch. &middot; 165 m²</span>
+                                <span class="property-price">650 000 FCFA / mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Vente - Studio -->
+                    <article class="property-card" data-category="vente">
+                        <div class="property-image-box">
+                            <img src="images/studio.jpg" alt="Studio en vente">
+                        </div>
+                        <div class="property-body">
+                            <span class="property-meta-top">VENTE &middot; STUDIO</span>
+                            <h2 class="property-title">Studio Moderne — Golf</h2>
+                            <p class="property-desc">
+                                Studio fonctionnel et lumineux avec coin nuit, espace kitchenette et salle d'eau, adapté à un investissement locatif.
+                            </p>
+                            <div class="property-footer">
+                                <span class="property-specs">1 ch. &middot; 42 m²</span>
+                                <span class="property-price">24 000 000 FCFA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE COMMUN -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">IKA SOW</a>
+                <p class="footer-tagline">Conseil et accompagnement immobilier.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">NAVIGATION</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">CONTACT</h4>
+                <ul class="footer-contact-info">
+                    <li><a href="tel:+22393289006">93 28 90 06</a></li>
+                    <li><a href="mailto:sarank7066@gmail.com">sarank7066@gmail.com</a></li>
+                    <li>Bamako, Mali</li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 IKA SOW. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
